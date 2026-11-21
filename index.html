@@ -1,458 +1,820 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AnkamRavi Realty – Bhashyam Premium Villa Plots For Sale | West Hyderabad</title>
-  <meta name="description" content="AnkamRavi Realty – Your trusted advisor for Bhashyam Developers HMDA/DTCP approved premium villa plots in West Hyderabad. 100% Vaastu compliant, clear title and spot registration." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ankam Ravi Realty · Bhashyam Developers Villa Plots in Hyderabad</title>
+<meta name="description" content="HMDA, DTCP & RERA approved Bhashyam villa plots in Hyderabad: Cyber County-V near TCS Adibatla, Bhashyam Western County near RRR, and the new Kollur launch. Live plot availability and WhatsApp booking with Ankam Ravi.">
+<meta name="theme-color" content="#0b2545">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b2545; --navy-2:#13315c; --ink:#14213d; --muted:#5b6478; --line:#e5e8ef;
+  --bg:#f6f8fb; --card:#fff; --gold:#e0a526; --gold-2:#f4c95d; --red:#d62839;
+  --green:#1f9d55; --green-soft:#d9f2e3; --amber:#f2a516; --amber-soft:#fdf0d2; --sold:#9aa3b2;
+  --mort:#7c5cc4; --mort-soft:#ece6fa;
+  --wa:#25d366; --radius:16px; --shadow:0 6px 24px rgba(11,37,69,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;padding-bottom:76px}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;letter-spacing:-.01em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 16px}
+section{padding:56px 0;scroll-margin-top:64px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.h2{font-size:clamp(26px,5vw,38px);margin:6px 0 10px;color:var(--navy)}
+.lead{color:var(--muted);max-width:660px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:12px;font-weight:700;font-size:15px;transition:transform .15s, box-shadow .15s;white-space:nowrap}
+.btn:active{transform:scale(.98)}
+.btn-wa{background:var(--wa);color:#073b1f}
+.btn-wa:hover{box-shadow:0 6px 18px rgba(37,211,102,.4)}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-line{border:1.5px solid var(--navy);color:var(--navy);background:#fff}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.sm{padding:10px 14px;font-size:14px}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.95);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand-mark{width:40px;height:40px;border-radius:11px;background:linear-gradient(135deg,var(--navy),var(--navy-2));display:grid;place-items:center;color:var(--gold-2);font-family:Fraunces,serif;font-weight:700;font-size:17px;flex:none}
+.brand b{display:block;font-size:16px;color:var(--navy);line-height:1.1;white-space:nowrap}
+.brand small{display:block;font-size:10.5px;color:var(--gold);letter-spacing:.12em;font-weight:800;white-space:nowrap}
+.nav-links{display:none;gap:20px;font-weight:600;font-size:14px;color:var(--muted)}
+.nav-links a:hover{color:var(--navy)}
+.nav-cta{display:flex;gap:8px;align-items:center}
+.nav-call{display:flex;align-items:center;gap:6px;font-weight:700;color:var(--navy);font-size:14px;padding:9px 11px;border-radius:10px;background:#eef2f8}
+.nav-call svg{width:16px;height:16px}
+.nav-call span{display:none}
+.nav-book{display:none}
+
+/* hero */
+.hero{position:relative;color:#fff;padding:0;min-height:600px;display:flex;align-items:flex-end;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url(img/aerial.jpg) center/cover no-repeat}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,37,69,.35) 0%,rgba(11,37,69,.55) 40%,rgba(8,25,48,.96) 100%)}
+.hero .wrap{position:relative;padding-top:110px;padding-bottom:28px;width:100%}
+.pill-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.pill{font-size:12px;font-weight:700;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(4px)}
+.pill.gold{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.hero h1{font-size:clamp(32px,7vw,58px);max-width:820px}
+.hero h1 em{font-style:normal;color:var(--gold-2)}
+.hero p{margin:12px 0 22px;max-width:600px;color:#dbe4f3;font-size:16px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:10px}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(255,255,255,.18);border-radius:14px;overflow:hidden;margin-top:28px}
+.fact{background:rgba(8,25,48,.74);padding:14px 16px}
+.fact b{display:block;font-size:20px;color:#fff;font-family:Fraunces,serif}
+.fact span{font-size:12px;color:#b9c6dc}
+
+.trust{background:#fff;border-bottom:1px solid var(--line);padding:16px 0}
+.trust .wrap{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none}
+.trust .wrap::-webkit-scrollbar{display:none}
+.tchip{flex:none;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--navy);background:var(--bg);border:1px solid var(--line);padding:8px 12px;border-radius:999px}
+.tchip i{width:20px;height:20px;border-radius:50%;background:var(--green-soft);color:var(--green);display:grid;place-items:center;font-style:normal;font-size:12px;font-weight:800}
+
+/* venture cards */
+.vgrid{display:grid;gap:22px;margin-top:26px}
+.vc{background:#fff;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 10px 30px rgba(11,37,69,.09);display:flex;flex-direction:column}
+.vc.pre{border:2px solid var(--gold)}
+.vc-ph{position:relative;aspect-ratio:16/10;background:center/cover #13315c;color:#fff}
+.vc-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,0) 35%,rgba(6,19,40,.85) 100%)}
+.vc-ph>*{position:relative;z-index:1}
+.vc-badges{position:absolute;top:14px;left:14px;right:14px;display:flex;flex-wrap:wrap;gap:6px}
+.bdg{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:999px;display:inline-flex;align-items:center;gap:6px}
+.bdg.run{background:#0f5132;color:#fff}
+.bdg.run::before{content:"";width:7px;height:7px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 3px rgba(74,222,128,.25)}
+.bdg.up{background:var(--gold);color:var(--navy)}
+.bdg.area{background:rgba(6,19,40,.7);color:var(--gold-2);text-transform:none;letter-spacing:0;font-size:12px;border:1px solid rgba(244,201,93,.4)}
+.vc-price{position:absolute;left:16px;right:16px;bottom:14px;display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.vc-price b{font-size:34px;font-weight:800;line-height:1;font-family:"Plus Jakarta Sans",sans-serif;text-shadow:0 2px 10px rgba(0,0,0,.4)}
+.vc-price b small{font-size:14px;font-weight:600;margin-left:4px}
+.vc-price b.gold{color:var(--gold-2);font-size:24px}
+.vc-price span{font-size:12.5px;font-weight:800;background:rgba(6,19,40,.8);border:1px solid rgba(74,222,128,.5);color:#86efac;padding:6px 10px;border-radius:9px;white-space:nowrap}
+.vc.pre .vc-ph{aspect-ratio:auto;min-height:290px}
+.vc-soon{position:absolute;inset:0;display:grid;place-items:start center;text-align:center;padding:108px 16px 64px;background:radial-gradient(circle at 50% 30%,#1d4d3a,#0a2a20 70%)}
+.vc-soon b{display:block;font-family:Fraunces,serif;font-size:34px;letter-spacing:.08em;color:var(--gold-2)}
+.vc-soon small{display:block;font-size:12px;letter-spacing:.25em;color:#cfe0d6;margin-top:6px;text-transform:uppercase}
+.vc-prev{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#0b1a30;padding:10px 14px}
+.vc-prev>span{font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--gold-2)}
+.vc-prev div{display:flex;gap:8px}
+.pv{font-size:13px;font-weight:700;padding:8px 12px;border-radius:9px;display:inline-flex;align-items:center;gap:6px}
+.pv.l{background:#1b2c47;color:#fff;border:1px solid #2c4166}
+.pv.b{background:var(--gold);color:var(--navy)}
+.vc-bd{padding:20px 18px;display:flex;flex-direction:column;gap:16px;flex:1}
+.vc-t{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.vc-t h3{font-size:23px;color:var(--navy)}
+.vc-t .ob{flex:none;font-size:10.5px;font-weight:800;letter-spacing:.1em;color:#a86b00;background:var(--amber-soft);border:1px solid #f4d48a;padding:5px 9px;border-radius:999px;margin-top:4px}
+.vc-loc{font-size:14px;color:var(--muted);margin-top:-10px}
+.vc-boxes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vc-boxes div{border-radius:12px;padding:11px 12px;min-width:0}
+.vc-boxes .ap{background:#ecfdf3;border:1px solid #b7ebcd}
+.vc-boxes .ti{background:#fffbeb;border:1px solid #f6e3a8}
+.vc-boxes span{display:block;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#0f5132}
+.vc-boxes .ti span{color:#a86b00}
+.vc-boxes b{display:block;font-size:14px;color:var(--ink);margin:2px 0 1px}
+.vc-boxes small{display:block;font-size:11.5px;color:var(--muted);overflow-wrap:anywhere}
+.vc-stats{display:grid;grid-template-columns:repeat(3,1fr);background:var(--bg);border:1px solid var(--line);border-radius:12px}
+.vc-stats div{text-align:center;padding:11px 4px}
+.vc-stats div+div{border-left:1px solid var(--line)}
+.vc-stats span{display:block;font-size:11.5px;color:var(--muted)}
+.vc-stats b{font-size:15px;color:var(--navy)}
+.vc-stats b.g{color:var(--green)}
+.vc-stats b.o{color:#c2410c}
+.vc-h{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.vc-am{list-style:none;display:grid;gap:7px;font-size:14px}
+.vc-am li{display:flex;gap:8px}
+.vc-am li::before{content:"✓";color:var(--green);font-weight:800;flex:none}
+.vc-cn{display:flex;flex-wrap:wrap;gap:7px}
+.vc-cn span{font-size:12.5px;font-weight:700;color:#9a3412;background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;padding:5px 9px}
+.vc-acts{display:grid;gap:8px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.vc-acts .btn{width:100%;text-transform:uppercase;letter-spacing:.06em;font-size:14px;padding:14px}
+.btn-dk{background:#0f5132;color:#fff}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:80;background:#050b16;display:none;flex-direction:column}
+.lb.on{display:flex}
+.lb-top{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;color:#fff;gap:10px}
+.lb-top b{font-size:15px}
+.lb-top small{color:#9fb0c9;font-size:12px;display:block}
+.lb-x{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:24px;flex:none}
+.lb-strip{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.lb-strip::-webkit-scrollbar{display:none}
+.lb-strip figure{flex:none;width:100%;height:100%;scroll-snap-align:center;overflow:auto;display:flex;align-items:center;justify-content:center;padding:8px}
+.lb-strip img{max-width:none;width:100%;max-height:100%;object-fit:contain}
+.lb-strip img.zoomed{width:250%;max-height:none}
+.lb-bot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));color:#cbd5e1;font-size:13px}
+.lb-nav{display:flex;gap:8px}
+@media (max-width:480px){.lb-hint{display:none}}
+.lb-nav button{width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.12);color:#fff;font-size:20px}
+
+/* venture detail tabs */
+#details{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-top:18px;padding-bottom:2px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);font-weight:700;font-size:14px;background:#fff;color:var(--ink)}
+.tab[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.dhead{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.dhead h3{font-size:30px;color:var(--navy)}
+.dhead .addr{color:var(--muted);font-size:14px}
+.pitch{font-size:16px;color:var(--ink);max-width:760px}
+.gallery{display:grid;grid-template-columns:repeat(var(--n,4),80%);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:20px -16px 0;padding:0 16px 6px;scrollbar-width:none}
+.gallery::-webkit-scrollbar{display:none}
+.gallery figure{scroll-snap-align:start;border-radius:14px;overflow:hidden;position:relative;aspect-ratio:4/3;background:#dde3ec}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.gallery figcaption{position:absolute;left:10px;bottom:10px;background:rgba(11,37,69,.82);color:#fff;font-size:12px;font-weight:600;padding:4px 9px;border-radius:8px}
+.kv{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:20px}
+.kv div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 14px}
+.kv span{display:block;font-size:12px;color:var(--muted)}
+.kv b{font-size:15px;color:var(--navy)}
+.two{display:grid;gap:18px;margin-top:20px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.panel h4{font-family:Fraunces,serif;font-size:19px;color:var(--navy);margin-bottom:12px}
+.ticks{list-style:none;display:grid;gap:9px}
+.ticks li{display:flex;gap:10px;font-size:14.5px}
+.ticks li::before{content:"✓";flex:none;width:20px;height:20px;border-radius:6px;background:var(--green-soft);color:var(--green);font-weight:800;font-size:12px;display:grid;place-items:center;margin-top:1px}
+.loc{list-style:none}
+.loc li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.loc li:last-child{border-bottom:0}
+.loc li b{color:var(--navy);white-space:nowrap;font-size:12.5px;background:#eef2f8;padding:2px 8px;border-radius:6px;height:fit-content}
+.official{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff}
+.official img{width:100%}
+.official p{font-size:12.5px;color:var(--muted);padding:10px 14px}
+.dacts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+
+/* standards */
+.std{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
+.std div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.std .ic{font-size:24px}
+.std b{display:block;color:var(--navy);margin:6px 0 4px;font-size:15px}
+.std p{font-size:13px;color:var(--muted)}
+.ground{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:24px}
+.ground figure{border-radius:14px;overflow:hidden;aspect-ratio:4/3;position:relative}
+.ground img{width:100%;height:100%;object-fit:cover}
+.ground figure:first-child{grid-column:1/-1;aspect-ratio:16/9}
+.ground figcaption{position:absolute;left:10px;bottom:10px;background:rgba(11,37,69,.82);color:#fff;font-size:12px;font-weight:600;padding:4px 9px;border-radius:8px}
+
+/* sold out */
+#soldout{background:linear-gradient(180deg,#fff,var(--bg))}
+.sgrid{display:grid;grid-template-columns:repeat(5,82%);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:24px -16px 0;padding:0 16px 8px;scrollbar-width:none}
+.sgrid::-webkit-scrollbar{display:none}
+.scard{scroll-snap-align:start;background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.scard .ph{aspect-ratio:16/9;background:center/cover;position:relative}
+.stamp{position:absolute;top:12px;right:12px;background:var(--red);color:#fff;font-weight:800;font-size:11.5px;padding:5px 10px;border-radius:8px;letter-spacing:.08em;transform:rotate(3deg);box-shadow:0 4px 12px rgba(214,40,57,.35)}
+.scard .bd{padding:14px 16px}
+.scard b{font-size:17px;color:var(--navy);font-family:Fraunces,serif}
+.scard small{display:block;color:var(--gold);font-weight:700;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;margin:2px 0 6px}
+.scard p{font-size:13.5px;color:var(--muted)}
+
+/* booking */
+#visit{background:linear-gradient(180deg,var(--navy),#081a33);color:#fff}
+#visit .h2{color:#fff}
+#visit .lead{color:#b9c6dc}
+.vwrap{display:grid;gap:22px;margin-top:24px}
+form.book{background:#fff;color:var(--ink);border-radius:20px;padding:20px;display:grid;gap:16px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.fld{display:grid;gap:6px}
+.fld>label,.fld>.lbl{font-size:13px;font-weight:700;color:var(--navy)}
+.fld input,.fld select{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);appearance:none}
+.fld select{background-image:linear-gradient(45deg,transparent 50%,#5b6478 50%),linear-gradient(135deg,#5b6478 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:36px}
+.fld input:focus,.fld select:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(19,49,92,.12)}
+.fld .err{font-size:12px;color:var(--red);display:none}
+.fld.bad input{border-color:var(--red)}
+.fld.bad .err{display:block}
+.days{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.days::-webkit-scrollbar{display:none}
+.day{flex:none;width:64px;padding:9px 0;border-radius:12px;border:1.5px solid var(--line);text-align:center;background:#fff}
+.day small{display:block;font-size:11px;color:var(--muted);font-weight:600}
+.day b{font-size:18px;color:var(--navy)}
+.day[aria-pressed=true]{background:var(--navy);border-color:var(--navy)}
+.day[aria-pressed=true] small,.day[aria-pressed=true] b{color:#fff}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.slots .chip{text-align:center;padding:10px 4px;font-size:12.5px;line-height:1.3}
+.rowx{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.toggle{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--bg);border-radius:12px;padding:12px 14px;font-size:14px;font-weight:600}
+.toggle small{display:block;font-weight:500;color:var(--muted);font-size:12px}
+.switch{position:relative;width:46px;height:28px;flex:none}
+.switch input{opacity:0;width:0;height:0}
+.switch span{position:absolute;inset:0;background:#cfd6e3;border-radius:99px;transition:.2s}
+.switch span::after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:.2s;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.switch input:checked+span{background:var(--green)}
+.switch input:checked+span::after{transform:translateX(18px)}
+.selplot{display:none;align-items:center;justify-content:space-between;gap:10px;background:var(--green-soft);border-radius:12px;padding:10px 12px;font-size:13.5px;color:#0f5132;font-weight:600}
+.selplot.on{display:flex}
+.selplot button{font-size:12px;font-weight:700;text-decoration:underline}
+.steps{display:grid;gap:14px;align-content:start}
+.step{display:flex;gap:14px}
+.step i{flex:none;width:34px;height:34px;border-radius:50%;background:rgba(224,165,38,.18);color:var(--gold-2);display:grid;place-items:center;font-style:normal;font-weight:800}
+.step b{display:block}
+.step span{color:#b9c6dc;font-size:14px}
+.preview{background:#e7ddd3;border-radius:16px;padding:14px;margin-top:6px}
+.bubble{background:#dcf8c6;color:#111;border-radius:12px 12px 2px 12px;padding:10px 12px;font-size:13px;white-space:pre-wrap;max-width:94%;margin-left:auto;box-shadow:0 1px 1px rgba(0,0,0,.1);font-family:system-ui,sans-serif}
+.preview small{display:block;color:#6b5f55;font-size:11px;margin-bottom:8px;text-align:center}
+
+/* about */
+.about{display:grid;gap:18px;margin-top:22px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.stats div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 10px;text-align:center}
+.stats b{display:block;font-family:Fraunces,serif;font-size:26px;color:var(--navy)}
+.stats span{font-size:12px;color:var(--muted)}
+.agent{display:flex;gap:16px;align-items:center}
+.avatar{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-2));display:grid;place-items:center;font-family:Fraunces,serif;font-size:24px;color:var(--navy);flex:none}
+.why{display:grid;gap:10px;margin-top:16px}
+.why div{display:flex;gap:12px;align-items:flex-start;font-size:14.5px}
+.why i{font-style:normal;font-size:20px;flex:none}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:4px 16px;margin-top:10px}
+summary{cursor:pointer;font-weight:700;color:var(--navy);padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:20px;line-height:1;color:var(--muted)}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 14px;color:var(--muted);font-size:14.5px}
+
+footer{background:#061328;color:#9fb0c9;padding:40px 0 30px;font-size:14px}
+footer .wrap{display:grid;gap:22px}
+footer b{color:#fff}
+footer a:hover{color:#fff}
+footer .flinks a{display:block;padding:3px 0}
+.disc{font-size:11.5px;color:#6f819d;border-top:1px solid rgba(255,255,255,.08);padding-top:16px}
+
+.bbar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--line);display:grid;grid-template-columns:.8fr 1fr 1.35fr;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+.bbar a{display:flex;align-items:center;justify-content:center;gap:6px;border-radius:12px;font-weight:700;font-size:14px;padding:12px 6px}
+.bbar svg{width:18px;height:18px}
+.bbar .c{background:#eef2f8;color:var(--navy)}
+.bbar .p{background:#eef2f8;color:var(--navy)}
+.bbar .w{background:var(--wa);color:#073b1f}
+.fab{display:none}
+
+@media (min-width:480px){ .nav-call span{display:inline} }
+@media (min-width:720px){
+  .facts{grid-template-columns:repeat(4,1fr)}
+  .vgrid{grid-template-columns:repeat(2,1fr)}
+  .kv{grid-template-columns:repeat(4,1fr)}
+  .two{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:repeat(var(--n,4),1fr);overflow:visible;margin:20px 0 0;padding:0}
+  .about{grid-template-columns:1.1fr 1fr;align-items:start}
+  .std{grid-template-columns:repeat(4,1fr)}
+  .ground{grid-template-columns:repeat(4,1fr)}
+  .ground figure:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+  .sgrid{grid-template-columns:repeat(5,minmax(260px,1fr))}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  footer .wrap{grid-template-columns:1.6fr 1fr 1fr 1.2fr}
+  .sheet{left:auto;right:24px;bottom:24px;width:420px;border-radius:22px;transform:translateY(calc(100% + 40px))}
+}
+@media (min-width:1000px){
+  body{padding-bottom:0}
+  .nav-links{display:flex}
+  .nav-book{display:inline-flex}
+  .bbar{display:none}
+  .fab{display:grid;position:fixed;right:22px;bottom:22px;z-index:50;width:58px;height:58px;border-radius:50%;background:var(--wa);place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.45);color:#fff}
+  .fab svg{width:30px;height:30px}
+  .hero{min-height:660px}
+  .vgrid{grid-template-columns:repeat(3,1fr);align-items:stretch}
+  .vwrap{grid-template-columns:1fr 1.1fr;align-items:start}
+  .dhead{flex-direction:row;justify-content:space-between;align-items:flex-end}
+  section{padding:80px 0}
+}
+</style>
 </head>
 <body>
 
-  <!-- FLOATING BUTTONS -->
-  <div class="floating-buttons">
-    <a href="https://wa.me/919908074309" class="float-btn whatsapp-btn" target="_blank" id="whatsapp-float">
-      <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-      WhatsApp Bhashyam
-    </a>
-    <a href="tel:+919908074309" class="float-btn phone-float-btn" id="phone-float">
-      <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-      +91 99080 74309
-    </a>
-  </div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.79-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.43-9.43a9.4 9.4 0 0 1 9.42 9.43c0 5.2-4.23 9.42-9.44 9.42m8.02-17.44A11.27 11.27 0 0 0 12.05.75C5.8.75.7 5.84.7 12.1c0 2 .52 3.95 1.52 5.67L.6 23.65l6.02-1.58a11.33 11.33 0 0 0 5.42 1.38h.01c6.25 0 11.35-5.09 11.35-11.35 0-3.03-1.18-5.88-3.33-8.03"/></symbol>
+  <symbol id="i-call" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+</svg>
 
-  <!-- HEADER -->
-  <header class="header" id="header">
-    <div class="header-inner">
-      <a href="#" class="logo" id="logo-link">
-        <div class="logo-icon">
-          <svg viewBox="0 0 40 40" fill="none" width="36" height="36">
-            <polygon points="20,4 36,32 4,32" fill="#E87B2B"/>
-            <polygon points="20,10 30,28 10,28" fill="#1a1a2e"/>
-          </svg>
-        </div>
-        <div class="logo-text">
-          <span class="logo-main">ANKAMRAVI REALTY</span>
-          <span class="logo-sub">BHASHYAM DEVELOPERS</span>
-        </div>
-      </a>
-      <nav class="nav-desktop">
-        <a href="#home" class="nav-link" id="nav-home">Home</a>
-        <a href="#amenities" class="nav-link" id="nav-amenities">Amenities</a>
-        <a href="#projects" class="nav-link" id="nav-projects">Projects</a>
-        <a href="#about" class="nav-link" id="nav-about">About</a>
-        <a href="#enquire" class="nav-link" id="nav-contact">Contact</a>
-      </nav>
-      <div class="header-cta">
-        <a href="tel:+919908074309" class="header-phone" id="header-phone">
-          <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-          +91 99080 74309
-        </a>
-        <a href="#enquire" class="btn-enquire" id="header-enquire">ENQUIRE NOW</a>
-        <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </div>
-    <nav class="nav-mobile" id="mobile-nav">
-      <a href="#home" class="mobile-nav-link">Home</a>
-      <a href="#amenities" class="mobile-nav-link">Amenities</a>
-      <a href="#projects" class="mobile-nav-link">Projects</a>
-      <a href="#about" class="mobile-nav-link">About</a>
-      <a href="#enquire" class="mobile-nav-link">Contact</a>
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="Ankam Ravi Realty home">
+      <span class="brand-mark">AR</span>
+      <span><b>Ankam Ravi Realty</b><small>BHASHYAM DEVELOPERS</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#ventures">Ventures</a>
+      <a href="#soldout">Sold Out</a>
+      <a href="#visit">Site Visit</a>
+      <a href="#about">About</a>
     </nav>
-  </header>
-
-  <!-- HERO SECTION -->
-  <section class="hero" id="home">
-    <div class="hero-slides">
-      <div class="hero-slide active" style="background-image:url('hero_banner.png')">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-          <div class="hero-badge">Bhashyam Developers | HMDA, DTCP &amp; RERA Approved</div>
-          <h1 class="hero-title">Bhashyam Premium<br/>Villa Plots <span class="title-accent">For Sale</span></h1>
-          <p class="hero-subtitle">Explore benchmark gated plotted communities by <strong>Bhashyam Developers</strong> along high-growth West Hyderabad economic corridors.</p>
-          <div class="hero-tags">
-            <span class="hero-tag">100% Vaastu Compliant</span>
-            <span class="hero-tag">Bhashyam Clear Title &amp; Spot Registration</span>
-            <span class="hero-tag">Lush Avenue Greenery &amp; Parks</span>
-            <span class="hero-tag">West Hyderabad Corridors</span>
-          </div>
-          <div class="hero-actions">
-            <a href="#enquire" class="btn-primary" id="hero-enquire">ENQUIRE NOW</a>
-            <a href="tel:+919908074309" class="btn-ghost" id="hero-phone">+91 99080 74309</a>
-          </div>
-        </div>
-      </div>
-      <div class="hero-slide" style="background-image:url('project_western_county.png')">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-          <div class="hero-badge">Adjacent to RRR &bull; Shankarpally, Mokila Highway</div>
-          <h1 class="hero-title">Bhashyam <span class="title-accent">Western County</span></h1>
-          <p class="hero-subtitle">85 Acres of master-planned gated community. DTCP &amp; RERA Approved. Starting at <strong>Rs.18,500/Sq.Yd.</strong></p>
-          <div class="hero-actions">
-            <a href="#projects" class="btn-primary">VIEW PROJECT</a>
-            <a href="tel:+919908074309" class="btn-ghost">+91 99080 74309</a>
-          </div>
-        </div>
-      </div>
-      <div class="hero-slide" style="background-image:url('project_cyber_county.png')">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-          <div class="hero-badge">Near TCS Adibatla &bull; Mangalpally, ORR Exit 12</div>
-          <h1 class="hero-title">Bhashyam <span class="title-accent">Cyber County V</span></h1>
-          <p class="hero-subtitle">65 Acres adjacent to Adibatla IT Hub. HMDA &amp; RERA Approved. Starting at <strong>Rs.26,000/Sq.Yd.</strong></p>
-          <div class="hero-actions">
-            <a href="#projects" class="btn-primary">VIEW PROJECT</a>
-            <a href="tel:+919908074309" class="btn-ghost">+91 99080 74309</a>
-          </div>
-        </div>
-      </div>
+    <div class="nav-cta">
+      <a class="nav-call" href="tel:+919908074309" aria-label="Call 99080 74309"><svg><use href="#i-call"/></svg><span>99080 74309</span></a>
+      <a class="btn btn-wa sm nav-book" data-wa="visit" href="#"><svg><use href="#i-wa"/></svg>Book Site Visit</a>
     </div>
-    <button class="slide-arrow prev" id="slide-prev">&#8249;</button>
-    <button class="slide-arrow next" id="slide-next">&#8250;</button>
-    <div class="slide-dots" id="slide-dots">
-      <button class="dot active" data-slide="0"></button>
-      <button class="dot" data-slide="1"></button>
-      <button class="dot" data-slide="2"></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-bg" role="img" aria-label="Aerial view of a green gated plotted community"></div>
+    <div class="wrap">
+      <div class="pill-row">
+        <span class="pill gold">HMDA · DTCP · RERA Approved</span>
+        <span class="pill">Clear Title · Spot Registration</span>
+        <span class="pill">Free Site Visit Pickup</span>
+      </div>
+      <h1>Book your <em>free site visit</em> to Bhashyam villa plots.</h1>
+      <p>Bhashyam Western County near the RRR, Bhashyam Cyber County V near TCS Adibatla, and the new Kollur launch. HMDA, DTCP &amp; RERA approved, clear title, spot registration. Pick a venture, tap book, and the free AC cab picks you up.</p>
+      <div class="hero-ctas">
+        <a href="#" data-wa="visit" class="btn btn-gold"><svg><use href="#i-wa"/></svg>Book Free Site Visit</a>
+        <a href="#ventures" class="btn btn-ghost">View Ventures &amp; Prices</a>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>20+ Years</b><span>Bhashyam legacy</span></div>
+        <div class="fact"><b>50+</b><span>townships delivered</span></div>
+        <div class="fact"><b>750+ Acres</b><span>developed in Hyderabad</span></div>
+        <div class="fact"><b>10,000+</b><span>happy clients</span></div>
+      </div>
     </div>
   </section>
 
-  <!-- TRUST BAR -->
-  <div class="trust-bar" id="trust-bar">
-    <div class="trust-bar-inner">
-      <div class="trust-item">HMDA / DTCP Approved</div>
-      <div class="trust-divider"></div>
-      <div class="trust-item">RERA Registered</div>
-      <div class="trust-divider"></div>
-      <div class="trust-item">Bank Loans Available</div>
-      <div class="trust-divider"></div>
-      <div class="trust-item">100% Vaastu Compliant</div>
-      <div class="trust-divider"></div>
-      <div class="trust-item">Immediate Spot Registration</div>
+  <div class="trust">
+    <div class="wrap">
+      <span class="tchip"><i>✓</i>HMDA / DTCP sanctioned layouts</span>
+      <span class="tchip"><i>✓</i>TS‑RERA registered</span>
+      <span class="tchip"><i>✓</i>100% clear title</span>
+      <span class="tchip"><i>✓</i>Same‑day spot registration</span>
+      <span class="tchip"><i>✓</i>Up to 50% bank loan</span>
+      <span class="tchip"><i>✓</i>Vaastu‑compliant plans</span>
     </div>
   </div>
 
-  <!-- AMENITIES -->
-  <section class="amenities-section" id="amenities">
-    <div class="container">
-      <div class="section-label">BHASHYAM STANDARDS &amp; SERVICES</div>
-      <h2 class="section-title">A Myriad of <span class="accent">World-Class Amenities</span></h2>
-      <p class="section-sub">Experience benchmark infrastructure and green living in every gated venture developed by Bhashyam Developers.</p>
-      <div class="amenities-grid">
-        <div class="amenity-card"><div class="amenity-icon am-icon-1"></div><div class="amenity-body"><h3>HMDA &amp; RERA Approved</h3><p>All Bhashyam projects are 100% HMDA / DTCP &amp; RERA approved with clear titles ready for immediate spot registration.</p></div></div>
-        <div class="amenity-card"><div class="amenity-icon am-icon-2"></div><div class="amenity-body"><h3>High Capital Appreciation</h3><p>Bhashyam ventures are strategically situated on West Hyderabad corridors offering high YoY growth and unmatched ROI.</p></div></div>
-        <div class="amenity-card"><div class="amenity-icon am-icon-3"></div><div class="amenity-body"><h3>Bhashyam Premium Villa Plots</h3><p>Our ventures are master-planned gated communities designed for bespoke duplex and triplex villa living.</p></div></div>
-        <div class="amenity-card"><div class="amenity-icon am-icon-4"></div><div class="amenity-body"><h3>40ft &amp; 30ft Wide BT Roads</h3><p>Blacktop boulevards with kerbing, stormwater gutters, and avenue trees maintained meticulously by Bhashyam.</p></div></div>
-        <div class="amenity-card"><div class="amenity-icon am-icon-5"></div><div class="amenity-body"><h3>Underground Drainage System</h3><p>Entire Bhashyam venture has a future-proof underground drainage and sewage system.</p></div></div>
-        <div class="amenity-card"><div class="amenity-icon am-icon-6"></div><div class="amenity-body"><h3>Overhead Water Tank &amp; Supply</h3><p>Every Bhashyam plot connects to dedicated water distribution lines with a high-capacity overhead reservoir.</p></div></div>
-        <div class="amenity-card"><div class="amenity-icon am-icon-7"></div><div class="amenity-body"><h3>24/7 Security &amp; Compound Wall</h3><p>Gated entrance arch with solar perimeter fencing and round-the-clock security personnel.</p></div></div>
-        <div class="amenity-card"><div class="amenity-icon am-icon-8"></div><div class="amenity-body"><h3>Lush Parks &amp; Avenue Greenery</h3><p>Dedicated thematic parks, green lawns, and avenue plantation for serene and healthy family living.</p></div></div>
-      </div>
-      <div class="amenities-cta">
-        <a href="tel:+919908074309" class="btn-primary btn-large" id="schedule-visit">SCHEDULE A SITE VISIT</a>
-      </div>
+  <!-- RUNNING VENTURES -->
+  <section id="ventures">
+    <div class="wrap">
+      <span class="eyebrow">Running &amp; Upcoming Ventures</span>
+      <h2 class="h2">Pick the corridor that fits your plans</h2>
+      <p class="lead">Two ventures selling now and one pre-launch, each on a road that's about to change. Compare them at a glance, preview the layout and brochure, then book a visit in one tap.</p>
+      <div class="vgrid" id="vgrid"></div>
     </div>
   </section>
 
-  <!-- PROJECTS -->
-  <section class="projects-section" id="projects">
-    <div class="container">
-      <div class="section-label orange-label">FEATURED PLOTTED COMMUNITIES - BHASHYAM DEVELOPERS</div>
-      <h2 class="section-title">Current Running &amp; <span class="accent">Upcoming Projects</span></h2>
-      <p class="section-sub">Explore our flagship active and upcoming plotted townships with <strong>HMDA / DTCP approvals</strong>, 100% Vaastu compliance, <strong>clear titles</strong>, and priority spot booking.</p>
-
-      <!-- Project 1 -->
-      <div class="project-card" id="project-western-county">
-        <div class="project-img-wrap">
-          <img src="project_western_county.png" alt="Bhashyam Western County" class="project-img" loading="lazy"/>
-          <div class="project-badges-top">
-            <span class="status-badge running">CURRENT RUNNING</span>
-            <span class="loc-badge">Adjacent to RRR</span>
+  <!-- SITE VISIT -->
+  <section id="visit">
+    <div class="wrap">
+      <span class="eyebrow">Book a Site Visit</span>
+      <h2 class="h2">Walk the land before you decide</h2>
+      <p class="lead">Takes 30 seconds. We'll open WhatsApp with your request already written. Just press send, and Ravi garu will confirm your slot and arrange the pickup.</p>
+      <div class="vwrap">
+        <form class="book" id="bookForm" novalidate>
+                    <div class="fld">
+            <label for="venture">Which venture?</label>
+            <select id="venture"></select>
           </div>
-          <div class="project-price-tag">Rs.18,500 <small>/Sq. Yd</small></div>
-          <div class="project-actions-bar">
-            <a href="#enquire" class="pab-btn">Preview</a>
-            <a href="#enquire" class="pab-btn">Layout Plan</a>
-            <a href="#enquire" class="pab-btn pab-orange">Brochure</a>
+          <div class="fld">
+            <span class="lbl">Preferred date</span>
+            <div class="days" id="days" role="group" aria-label="Preferred date"></div>
           </div>
-        </div>
-        <div class="project-body">
-          <h3 class="project-name">Bhashyam Western County</h3>
-          <p class="project-location">Shankarpally - Mokila Highway, Adjacent to RRR, West Hyderabad</p>
-          <div class="project-approvals">
-            <div class="appr-box"><strong>STATUTORY APPROVAL</strong><span>DTCP &amp; RERA Approved</span></div>
-            <div class="appr-box title-box"><strong>TITLE &amp; REG.</strong><span class="green-text">100% Clear Title</span></div>
-          </div>
-          <div class="project-stats-row">
-            <div class="pstat"><span class="pstat-val">85</span><span class="pstat-lbl">Total Acres</span></div>
-            <div class="pstat"><span class="pstat-val">38</span><span class="pstat-lbl">Available</span></div>
-            <div class="pstat"><span class="pstat-val">Avail.</span><span class="pstat-lbl">Bank Loan</span></div>
-          </div>
-          <div class="project-features-block">
-            <div class="pfb-title">AMENITIES &amp; FEATURES</div>
-            <ul><li>DTCP &amp; HMDA Approved Layout with 100% Clear Title &amp; Spot Registration</li><li>Entire Layout designed strictly as per Vaastu principles</li><li>Exclusive Club House &amp; Swimming Pool facility</li><li>All B.T. Roads (60ft &amp; 40ft wide blacktop avenues) with kerbing</li></ul>
-          </div>
-          <div class="project-features-block">
-            <div class="pfb-title">CONNECTIVITY &amp; PROXIMITY</div>
-            <ul><li>Adjacent to Regional Ring Road (RRR) – 1 min</li><li>Shankarpalli Railway Hub – 10 mins</li><li>Mobile Residential Corridor – 20 mins</li></ul>
-          </div>
-          <div class="project-cta-row">
-            <a href="tel:+919908074309" class="btn-site-visit">BOOK FREE SITE VISIT</a>
-            <a href="https://wa.me/919908074309" class="btn-whatsapp-price" target="_blank">WHATSAPP PRICE SHEET</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Project 2 -->
-      <div class="project-card" id="project-cyber-county">
-        <div class="project-img-wrap">
-          <img src="project_cyber_county.png" alt="Bhashyam Cyber County V" class="project-img" loading="lazy"/>
-          <div class="project-badges-top">
-            <span class="status-badge running">CURRENT RUNNING</span>
-            <span class="loc-badge">Near TCS Adibatla</span>
-          </div>
-          <div class="project-price-tag">Rs.26,000 <small>/Sq. Yd</small></div>
-          <div class="project-actions-bar">
-            <a href="#enquire" class="pab-btn">Preview</a>
-            <a href="#enquire" class="pab-btn">Layout Plan</a>
-            <a href="#enquire" class="pab-btn pab-orange">Brochure</a>
-          </div>
-        </div>
-        <div class="project-body">
-          <h3 class="project-name">Bhashyam Cyber County V</h3>
-          <p class="project-location">Mangalpally, Near Adibatla &amp; ORR Exit No. 12</p>
-          <div class="project-approvals">
-            <div class="appr-box"><strong>STATUTORY APPROVAL</strong><span>HMDA &amp; RERA Approved</span></div>
-            <div class="appr-box title-box"><strong>TITLE &amp; REG.</strong><span class="green-text">100% Clear Title</span></div>
-          </div>
-          <div class="project-stats-row">
-            <div class="pstat"><span class="pstat-val">65</span><span class="pstat-lbl">Total Acres</span></div>
-            <div class="pstat"><span class="pstat-val">24</span><span class="pstat-lbl">Available</span></div>
-            <div class="pstat"><span class="pstat-val">Avail.</span><span class="pstat-lbl">Bank Loan</span></div>
-          </div>
-          <div class="project-features-block">
-            <div class="pfb-title">AMENITIES &amp; FEATURES</div>
-            <ul><li>Prime Location near Adibatla &amp; ORR Exit No. 12 &amp; 13</li><li>HMDA-Approved Villa Plots – legally compliant investment</li><li>Proximity to TCS Adibatla, Foxconn, RGI Airport, TATA Aerospace</li><li>High Appreciation surrounded by mega IT, Aerospace &amp; Pharma hubs</li></ul>
-          </div>
-          <div class="project-features-block">
-            <div class="pfb-title">CONNECTIVITY &amp; PROXIMITY</div>
-            <ul><li>Outer Ring Road (ORR Exit 12) – 5 mins</li><li>TCS Adibatla (70-Acre IT Campus) – 8 mins</li><li>Foxconn Mega Manufacturing Facility – 7 mins</li></ul>
-          </div>
-          <div class="project-cta-row">
-            <a href="tel:+919908074309" class="btn-site-visit">BOOK FREE SITE VISIT</a>
-            <a href="https://wa.me/919908074309" class="btn-whatsapp-price" target="_blank">WHATSAPP PRICE SHEET</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Project 3 -->
-      <div class="project-card pre-launch-card" id="project-new-venture">
-        <div class="project-img-wrap">
-          <div class="coming-soon-img">
-            <div class="cs-inner">
-              <div class="cs-eyebrow">UPCOMING GATED COMMUNITY</div>
-              <div class="cs-headline">COMING SOON</div>
-              <div class="cs-place">KOLLUR, NANDIGAMA</div>
+          <div class="fld">
+            <span class="lbl">Preferred time</span>
+            <div class="slots" id="slots" role="group" aria-label="Preferred time">
+              <button type="button" class="chip" aria-pressed="true" data-v="Morning (9 AM – 12 PM)">Morning<br><small>9–12</small></button>
+              <button type="button" class="chip" aria-pressed="false" data-v="Afternoon (12 – 3 PM)">Afternoon<br><small>12–3</small></button>
+              <button type="button" class="chip" aria-pressed="false" data-v="Evening (3 – 6:30 PM)">Evening<br><small>3–6:30</small></button>
             </div>
           </div>
-          <div class="project-badges-top">
-            <span class="status-badge upcoming">UPCOMING PRE-LAUNCH</span>
-            <span class="loc-badge">Near ORR Exit 2 - Tellapur</span>
+          <div class="fld" id="f-name">
+            <label for="name">Your name</label>
+            <input id="name" autocomplete="name" placeholder="e.g. Srinivas Reddy">
+            <span class="err">Please enter your name</span>
           </div>
-          <div class="project-price-tag pre-price">Pre-Launch <small>Price on Request</small></div>
-          <div class="bookings-open-banner">BOOKINGS OPEN</div>
+          <div class="rowx">
+            <div class="fld" id="f-phone">
+              <label for="phone">Mobile</label>
+              <input id="phone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="10" placeholder="10‑digit number">
+              <span class="err">Enter a valid 10‑digit number</span>
+            </div>
+            <div class="fld">
+              <label for="people">Visitors</label>
+              <select id="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option></select>
+            </div>
+          </div>
+          <div class="fld">
+            <label class="toggle"><span>Free AC cab pickup<small>From your doorstep in Hyderabad</small></span>
+              <span class="switch"><input type="checkbox" id="pickup" checked><span></span></span>
+            </label>
+            <input id="pickupFrom" placeholder="Pickup area, e.g. Dilsukhnagar, Kukatpally">
+          </div>
+          <a class="btn btn-wa" id="bookBtn" href="https://wa.me/919908074309" target="_blank" rel="noopener" style="width:100%;padding:15px"><svg><use href="#i-wa"/></svg>Book on WhatsApp</a>
+          <p style="font-size:12px;color:var(--muted);text-align:center;margin-top:-6px">Opens a WhatsApp chat with Ankam Ravi · +91 99080 74309</p>
+        </form>
+        <div class="steps">
+          <div class="step"><i>1</i><div><b>Choose a venture or a plot</b><span>Pick from the live layout, or let us shortlist plots that fit your budget.</span></div></div>
+          <div class="step"><i>2</i><div><b>Pick a day</b><span>Site visits run 7 days a week, 9 AM to 6:30 PM.</span></div></div>
+          <div class="step"><i>3</i><div><b>Send on WhatsApp</b><span>Your details go pre‑filled. We'll confirm the visit, the cab timing and the live location.</span></div></div>
+          <div class="preview" aria-live="polite">
+            <small>Your WhatsApp message</small>
+            <div class="bubble" id="preview"></div>
+          </div>
         </div>
-        <div class="project-body">
-          <h3 class="project-name">Bhashyam New Venture <span class="bookings-tag">BOOKINGS OPEN</span></h3>
-          <p class="project-sub-name">(Kollur, Nandigama)</p>
-          <p class="project-location">Bhashyam developers new venture coming Kollur, Nandigama soon – Bookings open now</p>
-          <div class="project-approvals">
-            <div class="appr-box"><strong>STATUTORY STATUS</strong><span>HMDA Proposed</span></div>
-            <div class="appr-box title-box"><strong>TITLE &amp; REG.</strong><span class="green-text">100% Clear Title</span></div>
-          </div>
-          <div class="project-stats-row">
-            <div class="pstat"><span class="pstat-val">20</span><span class="pstat-lbl">Total Acres</span></div>
-            <div class="pstat"><span class="pstat-val">150</span><span class="pstat-lbl">Total Plots</span></div>
-            <div class="pstat"><span class="pstat-val">Avail.</span><span class="pstat-lbl">Bank Loan</span></div>
-          </div>
-          <div class="project-features-block">
-            <div class="pfb-title">HIGHLIGHTS &amp; LIVING AMENITIES</div>
-            <ul><li>Bhashyam new venture coming Kollur, Nandigama – Bookings open now</li><li>Near by Kollur Exit Number 2, Tellapur, Neopolis, Gachibowli &amp; Nanakaramguda</li><li>New luxury villas and apartments construction started</li><li>Families already living in neighboring villas</li></ul>
-          </div>
-          <div class="project-features-block">
-            <div class="pfb-title">CONNECTIVITY &amp; PROXIMITY</div>
-            <ul><li>Kollur ORR Exit Number 2 – 2 mins</li><li>Tellapur Hub – 3 mins</li><li>Neopolis Kokapet – 30 mins</li></ul>
-          </div>
-          <div class="project-cta-row">
-            <a href="tel:+919908074309" class="btn-site-visit">BOOK SITE VISIT / PRE-REGISTER</a>
-            <a href="https://wa.me/919908074309" class="btn-whatsapp-price" target="_blank">WHATSAPP PRE-LAUNCH OFFER</a>
-          </div>
-        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VENTURE DETAILS -->
+  <section id="details">
+    <div class="wrap">
+      <span class="eyebrow">Venture Details</span>
+      <h2 class="h2">Everything you'd ask on a site visit</h2>
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div id="detail"></div>
+    </div>
+  </section>
+
+  <!-- STANDARDS -->
+  <section id="standards" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <span class="eyebrow">The Bhashyam Standard</span>
+      <h2 class="h2">Built ready for your villa</h2>
+      <p class="lead">You're not buying a patch of land with stones around it. Every venture is delivered as a finished gated community, so you can start building the day you register.</p>
+      <div class="std">
+        <div><span class="ic">🛣️</span><b>Wide BT roads</b><p>40 ft and 30 ft blacktop roads with kerb stones, stormwater drains and tiled footpaths.</p></div>
+        <div><span class="ic">💧</span><b>Water &amp; drainage</b><p>Overhead tank with pipelines to every plot, plus a full underground drainage network.</p></div>
+        <div><span class="ic">💡</span><b>Power &amp; lighting</b><p>Underground electrical lines, a dedicated transformer and street lights on every road.</p></div>
+        <div><span class="ic">🛡️</span><b>Gated &amp; secure</b><p>Compound wall around the whole layout, a grand entrance arch and a security cabin.</p></div>
+        <div><span class="ic">🌳</span><b>Parks &amp; greenery</b><p>Landscaped parks, children's play areas and avenue trees lining the roads.</p></div>
+        <div><span class="ic">🏊</span><b>Club life</b><p>Clubhouse, swimming pool, open‑air cafeteria and a walking track (venture‑specific).</p></div>
+        <div><span class="ic">📜</span><b>Legal certainty</b><p>Link documents, revenue records and approvals checked before any plot is offered.</p></div>
+        <div><span class="ic">🏡</span><b>Villa construction</b><p>Want it built? The developer undertakes villa construction on your plot.</p></div>
+      </div>
+      <div class="ground">
+        <figure><img src="img/aerial.jpg" alt="Aerial view of a landscaped plotted community" loading="lazy"><figcaption>Master‑planned &amp; green</figcaption></figure>
+        <figure><img src="img/site1.jpg" alt="Security cabin with landscaped garden at a Bhashyam venture" loading="lazy"><figcaption>Security cabin</figcaption></figure>
+        <figure><img src="img/site2.jpg" alt="Cement concrete road with kerbing and street lights" loading="lazy"><figcaption>Internal roads</figcaption></figure>
+        <figure><img src="img/site3.jpg" alt="Tiled footpath along internal road" loading="lazy"><figcaption>Tiled footpaths</figcaption></figure>
+        <figure><img src="img/park.jpg" alt="Landscaped park with stepping stones and play area" loading="lazy"><figcaption>Parks &amp; play areas</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLD OUT -->
+  <section id="soldout">
+    <div class="wrap">
+      <span class="eyebrow">Delivered &amp; Sold Out</span>
+      <h2 class="h2">Promises kept, plots gone</h2>
+      <p class="lead">These finished Bhashyam communities sold every last plot. Families are building their homes there now. They're the best answer to "will the roads, parks and water tank really come?"</p>
+      <div class="sgrid" id="sgrid"></div>
+      <div class="dacts" style="margin-top:18px">
+        <a class="btn btn-wa" data-wa="slots" href="#"><svg><use href="#i-wa"/></svg>Ask for plots still available</a>
+        <a class="btn btn-line" href="#ventures">See running ventures</a>
       </div>
     </div>
   </section>
 
   <!-- ABOUT -->
-  <section class="about-section" id="about">
-    <div class="container">
-      <div class="section-label">ABOUT BHASHYAM DEVELOPERS</div>
-      <h2 class="section-title">Two Decades of Excellence in <span class="accent">Plotted Townships</span></h2>
-      <p class="section-sub">As one of Telangana's most respected land development institutions, <strong>Bhashyam Developers</strong> has empowered over 10,000 families and NRI investors to create generational wealth through 100% legally certified, HMDA &amp; DTCP approved premium villa plots.</p>
-
-      <div class="stats-row" id="stats-row">
-        <div class="stat-box"><div class="stat-num counter" data-target="20">0</div><div class="stat-suffix">+</div><div class="stat-lbl">Years Legacy</div></div>
-        <div class="stat-box"><div class="stat-num counter" data-target="50">0</div><div class="stat-suffix">+</div><div class="stat-lbl">Townships</div></div>
-        <div class="stat-box"><div class="stat-num counter" data-target="10000">0</div><div class="stat-suffix">+</div><div class="stat-lbl">Happy Clients</div></div>
-        <div class="stat-box"><div class="stat-num counter" data-target="100">0</div><div class="stat-suffix">%</div><div class="stat-lbl">Clear Titles</div></div>
-      </div>
-
-      <div class="about-legacy-card">
-        <h3>The Bhashyam Legacy of Trust</h3>
-        <p>Founded with the principle of uncompromising transparency, Bhashyam Developers meticulously vets every piece of land with a 35-year legal link document search by senior High Court advocates. From sanctioning statutory HMDA/DTCP layouts to laying underground infrastructure, avenue greenery, and 60ft wide boulevards, Bhashyam Developers delivers turnkey townships ready for immediate spot registration and dream villa construction.</p>
-      </div>
-
-      <div class="about-promises">
-        <div class="promise-item"><div class="promise-dot"></div><div><strong>100% HMDA &amp; DTCP Sanctioned Layouts:</strong> Strictly adhere to WALTA guidelines, road margins, and mortgaged open park spaces.</div></div>
-        <div class="promise-item"><div class="promise-dot"></div><div><strong>Immediate Spot Registration:</strong> Clear documentation enables same-day Sub-Registrar Office registration for all Bhashyam plots.</div></div>
-        <div class="promise-item"><div class="promise-dot"></div><div><strong>Bank Loans Available:</strong> Up to 80% financing readily available with hassle-free loan sanctioning support from leading banks.</div></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ADVISORS -->
-  <section class="advisors-section" id="advisors">
-    <div class="container">
-      <div class="section-label">DIRECTOR &amp; SENIOR ADVISORY DESK</div>
-      <h2 class="section-title">Expert Advisory &amp; <span class="accent">End-to-End Customer Support</span></h2>
-      <div class="advisors-grid">
-        <div class="advisor-card" id="advisor-founder">
-          <div class="advisor-avatar" style="background:linear-gradient(135deg,#E87B2B,#c45e18)">ARR</div>
-          <div class="advisor-info">
-            <h3>Our Property Director</h3>
-            <div class="advisor-role">DIRECTOR &amp; HEAD – BHASHYAM CHANNEL PARTNER</div>
-            <p>Heading our partnership with Bhashyam Developers for over two decades, ensuring every client gets a 100% legally certified, HMDA/DTCP approved premium villa plot with complete peace of mind.</p>
-          </div>
-        </div>
-        <div class="advisor-card" id="advisor-ramanji">
-          <div class="advisor-avatar" style="background:linear-gradient(135deg,#1a1a2e,#2d2d5e)">AR</div>
-          <div class="advisor-info">
-            <h3>Our Senior Advisor</h3>
-            <div class="advisor-role">SENIOR PROPERTY CONSULTANT – BHASHYAM DEVELOPMENTS</div>
-            <p>12+ years of dedicated experience guiding families and NRI investors through HMDA/DTCP approved plotted communities in West Hyderabad. Specialising in Kollur, Shankarpally, Adibatla, and other high-growth corridors with end-to-end advisory support.</p>
-          </div>
-        </div>
-      </div>
-      <div class="advisors-cta">
-        <a href="tel:+919908074309" class="btn-primary" id="connect-advisors">CONNECT WITH OUR ADVISORS</a>
-        <a href="tel:+919908074309" class="btn-ghost-dark" id="advisors-phone">+91 99080 74309</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ENQUIRE FORM -->
-  <section class="enquire-section" id="enquire">
-    <div class="container">
-      <div class="enquire-wrap">
-        <div class="enquire-left">
-          <div class="section-label">GET IN TOUCH</div>
-          <h2 class="section-title">Book a <span class="accent">Free Site Visit</span></h2>
-          <p>Talk to our expert advisors today. We will help you find the right Bhashyam plot for your dream home or investment portfolio.</p>
-          <div class="contact-items">
-            <div class="contact-item"><div class="ci-icon phone-icon">&#9990;</div><div><strong>Call Us</strong><br/><a href="tel:+919908074309">+91 99080 74309</a></div></div>
-            <div class="contact-item"><div class="ci-icon wa-icon">&#128172;</div><div><strong>WhatsApp</strong><br/><a href="https://wa.me/919908074309" target="_blank">Chat on WhatsApp</a></div></div>
-            <div class="contact-item"><div class="ci-icon hr-icon">&#128337;</div><div><strong>Office Hours</strong><br/><span>Mon-Sun: 9:00 AM - 8:00 PM</span></div></div>
-          </div>
-        </div>
-        <div class="enquire-right">
-          <form class="enquire-form" id="enquire-form">
-            <div class="form-row">
-              <div class="form-group"><label for="fname">Full Name</label><input type="text" id="fname" placeholder="Your full name" required/></div>
-              <div class="form-group"><label for="fphone">Phone Number</label><input type="tel" id="fphone" placeholder="+91 98765 43210" required/></div>
+  <section id="about">
+    <div class="wrap">
+      <span class="eyebrow">Your Advisor</span>
+      <h2 class="h2">One trusted person, from visit to registration</h2>
+      <div class="about">
+        <div class="panel">
+          <div class="agent">
+            <div class="avatar">AR</div>
+            <div>
+              <b style="font-size:18px;color:var(--navy)">Ankam Ravi</b>
+              <p style="color:var(--muted);font-size:14px">Ankam Ravi Realty · Bhashyam Developers</p>
             </div>
-            <div class="form-row">
-              <div class="form-group"><label for="femail">Email Address</label><input type="email" id="femail" placeholder="your@email.com"/></div>
-              <div class="form-group"><label for="fproject">Interested Project</label>
-                <select id="fproject" required>
-                  <option value="">Select a project</option>
-                  <option>Bhashyam Western County</option>
-                  <option>Bhashyam Cyber County V</option>
-                  <option>Bhashyam New Venture (Kollur)</option>
-                  <option>Any / Other</option>
-                </select>
-              </div>
-            </div>
-            <div class="form-group"><label for="fmessage">Message (Optional)</label><textarea id="fmessage" rows="3" placeholder="Tell us your requirements, budget, or questions..."></textarea></div>
-            <button type="submit" class="btn-form-submit" id="form-submit">BOOK FREE SITE VISIT NOW</button>
-            <p class="form-disclaimer">Your information is 100% confidential. We respect your privacy.</p>
-          </form>
-          <div class="form-success hidden" id="form-success">
-            <div class="success-icon">&#10003;</div>
-            <h3>Thank You!</h3>
-            <p>Our advisor will contact you shortly to schedule your site visit.</p>
-            <a href="https://wa.me/919908074309" class="btn-primary" target="_blank">Continue on WhatsApp</a>
           </div>
+          <p style="margin-top:14px;color:var(--muted)">Buying land is a big step. You deserve someone who answers the phone, shows you the documents and tells you plainly which plot is the better buy. Ravi garu handles your site visit, price discussion, bank loan paperwork and registration day himself.</p>
+          <div class="why">
+            <div><i>🤝</i><span><b>Straight answers</b>: real prices, real availability, no pressure.</span></div>
+            <div><i>📑</i><span><b>Documents first</b>: approvals, link documents and LP copies shared before you pay.</span></div>
+            <div><i>🏦</i><span><b>Loan help</b>: up to 50% bank finance with paperwork support.</span></div>
+            <div><i>🚗</i><span><b>Free pickup</b>: AC cab to the site and back.</span></div>
+          </div>
+          <div style="display:flex;gap:8px;margin-top:18px;flex-wrap:wrap">
+            <a class="btn btn-wa" data-wa="general" href="#"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+            <a class="btn btn-line" href="tel:+919908074309"><svg><use href="#i-call"/></svg>Call</a>
+            <a class="btn btn-line" href="https://www.facebook.com/share/19ot3Xiavc/" target="_blank" rel="noopener">Facebook</a>
+          </div>
+        </div>
+        <div>
+          <p style="font-weight:700;color:var(--navy);margin-bottom:10px;display:flex;align-items:center;gap:10px"><img src="img/bhashyam-logo.jpg" alt="" style="width:44px;mix-blend-mode:multiply">About Bhashyam Developers</p>
+          <p style="color:var(--muted);font-size:14.5px;margin-bottom:14px">For over two decades, Bhashyam has turned raw land on Hyderabad's outskirts into fully developed, government‑approved plotted communities. Each title goes through a long legal search before a single plot is sold, and each layout is delivered with roads, water, power and parks in place.</p>
+          <div class="stats">
+            <div><b>20+</b><span>Years legacy</span></div>
+            <div><b>50+</b><span>Townships</span></div>
+            <div><b>750+</b><span>Acres developed</span></div>
+            <div><b>10,000+</b><span>Happy clients</span></div>
+          </div>
+          <h3 style="font-size:20px;color:var(--navy);margin-top:26px">Common questions</h3>
+          <details><summary>Are these layouts legally approved?</summary><p>Yes. Bhashyam Cyber County V is HMDA &amp; RERA approved (000412/LO/PLG/HMDA/2023) and Bhashyam Western County is DTCP &amp; RERA approved (000318/LO/PLG/HMDA/2023), both with 100% clear title. We share copies during your visit.</p></details>
+          <details><summary>How much bank loan can I get?</summary><p>Up to 50% of the plot value through partner banks, subject to eligibility. We help with the paperwork.</p></details>
+          <details><summary>How fast can I register?</summary><p>Titles are clear, so registration can happen at the Sub‑Registrar office as soon as payment is complete, often the same day.</p></details>
+          <details><summary>Is the price negotiable?</summary><p>Listed rates are a starting point. Message us on WhatsApp for today's best offer on a specific plot.</p></details>
         </div>
       </div>
     </div>
   </section>
+</main>
 
-  <!-- FOOTER -->
-  <footer class="footer" id="footer">
-    <div class="footer-top">
-      <div class="container">
-        <div class="footer-grid">
-          <div class="footer-brand">
-            <div class="footer-logo">
-              <svg viewBox="0 0 40 40" fill="none" width="30" height="30"><polygon points="20,4 36,32 4,32" fill="#E87B2B"/><polygon points="20,10 30,28 10,28" fill="#0A0E1A"/></svg>
-              <div><span class="footer-logo-main">ANKAMRAVI REALTY</span><br/><span class="footer-logo-sub">BHASHYAM DEVELOPERS</span></div>
-            </div>
-            <p>Your trusted property advisory partner for Bhashyam Developers' premium villa plots across West Hyderabad's high-growth corridors.</p>
-            <div class="footer-btns">
-              <a href="https://wa.me/919908074309" class="f-wa-btn" target="_blank">WhatsApp Us</a>
-              <a href="tel:+919908074309" class="f-call-btn">Call Now</a>
-            </div>
-          </div>
-          <div class="footer-col">
-            <h4>Our Projects</h4>
-            <ul>
-              <li><a href="#project-western-county">Bhashyam Western County</a></li>
-              <li><a href="#project-cyber-county">Bhashyam Cyber County V</a></li>
-              <li><a href="#project-new-venture">Bhashyam New Venture (Kollur)</a></li>
-            </ul>
-          </div>
-          <div class="footer-col">
-            <h4>Quick Links</h4>
-            <ul>
-              <li><a href="#home">Home</a></li>
-              <li><a href="#amenities">Amenities</a></li>
-              <li><a href="#about">About Bhashyam</a></li>
-              <li><a href="#enquire">Enquire Now</a></li>
-            </ul>
-          </div>
-          <div class="footer-col">
-            <h4>Contact Us</h4>
-            <ul class="footer-contact-list">
-              <li><a href="tel:+919908074309">+91 99080 74309</a></li>
-              <li><a href="https://wa.me/919908074309" target="_blank">WhatsApp Us</a></li>
-              <li>Hyderabad, Telangana, India</li>
-              <li>Mon-Sun: 9:00 AM - 8:00 PM</li>
-            </ul>
-          </div>
-        </div>
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="brand"><span class="brand-mark">AR</span><span><b>Ankam Ravi Realty</b><small>BHASHYAM DEVELOPERS</small></span></div>
+      <p style="margin-top:12px">Approved villa plots in Hyderabad's fastest‑growing corridors. One call for site visits, prices, bank loans and registration.</p>
+    </div>
+    <div class="flinks">
+      <b>Ventures</b>
+      <div style="margin-top:8px" id="fvent"></div>
+    </div>
+    <div class="flinks">
+      <b>Contact</b>
+      <div style="margin-top:8px"><a href="tel:+919908074309">+91 99080 74309</a><a data-wa="general" href="#">WhatsApp us</a><a href="https://www.facebook.com/share/19ot3Xiavc/" target="_blank" rel="noopener">Facebook</a></div>
+    </div>
+    <div>
+      <b>Developer office</b>
+      <p style="margin-top:8px">Bhashyam Realtors, Plot No. 107, Kavuri Hills Phase‑1, Near Jubilee Ridge Hotel, Madhapur, Hyderabad 500081</p>
+    </div>
+    <p class="disc">Layouts, images, prices and availability are from the developer's marketing material and are indicative. They aren't a legal offering. Prices are negotiable and exclude registration charges. Plot availability changes daily, so please confirm before booking. © 2026 Ankam Ravi Realty.</p>
+  </div>
+</footer>
+
+<nav class="bbar" aria-label="Quick actions">
+  <a class="c" href="tel:+919908074309"><svg><use href="#i-call"/></svg>Call</a>
+  <a class="p" href="#ventures"><svg><use href="#i-grid"/></svg>Ventures</a>
+  <a class="w" data-wa="visit" href="#"><svg><use href="#i-wa"/></svg>Book Visit</a>
+</nav>
+<a class="fab" data-wa="general" href="#" aria-label="Chat on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+  <div class="lb-top"><div><b id="lbTitle"></b><small id="lbSub"></small></div><button class="lb-x" id="lbClose" aria-label="Close">×</button></div>
+  <div class="lb-strip" id="lbStrip"></div>
+  <div class="lb-bot"><span id="lbCount"></span><span class="lb-hint" style="font-size:12px">Double‑tap to zoom</span><div class="lb-nav"><button id="lbPrev" aria-label="Previous">‹</button><button id="lbNext" aria-label="Next">›</button></div></div>
+</div>
+
+<script>
+/* ================= CONFIG: edit here to update the site ================= */
+const WHATSAPP = "919908074309";      // Ankam Ravi's WhatsApp (country code + number)
+const SITE = "ankamravirealty.com";
+
+const VENTURES = [
+  {
+    id: "western-county", name: "Bhashyam Western County", status: "running", badge: "Now Selling",
+    area: "Shankarpally – Mokila Highway, Adjacent to RRR, West Hyderabad", address: "Yellakonda (V), Nawabpet (M), Vikarabad Dist.",
+    approval: "DTCP & RERA Approved", lp: "000318/LO/PLG/HMDA/2023", rate: 18500, sizes: "200 sq yd onwards",
+    extent: "85 Acres", plots: "2 phases", loan: "Available", left: "38 plots left",
+    banner: "img/wc-banner.jpg", tag: "Adjacent to RRR", sizeChip: "200+ Sq. Yd", avail: "38 Left", loanShort: "Loans Avail.",
+    approvalSub: "000318/LO/PLG/HMDA/2023",
+    layouts: [["img/wc-layout.jpg","Official DTCP layout · Phase I & II"],["img/wc-location.jpg","Location plan"]],
+    brochure: [],
+    amen: ["DTCP & HMDA Approved Layout with 100% Clear Title & Spot Registration","Entire layout designed strictly as per Vaastu principles","Exclusive Club House & Swimming Pool facility","All B.T. Roads (60 ft & 40 ft wide blacktop avenues) with kerbing"],
+    chips: ["Adjacent to Regional Ring Road (RRR) (1 min)","Shankarpalli Railway Hub (10 mins)","Mokila Residential Corridor (20 mins)"],
+    maps: "Yellakonda Nawabpet Shankarpally",
+    pitch: "The most affordable way into West Hyderabad. This 85‑acre community sits right on the Regional Ring Road, which is the next big growth ring, and an easy drive from Mokila and Shankarpally, which are already full of villa projects. Prices here today are what Mokila was a few years ago.",
+    gallery: [["img/wc-banner.jpg","Bhashyam Western County entrance"],["img/aerial.jpg","Master‑planned greens"],["img/park.jpg","Landscaped parks"],["img/site4.jpg","Wide internal roads"]],
+    highlights: ["DTCP‑approved layout, 100% Vaastu‑compliant","60 ft & 40 ft wide BT roads with kerbing","Clubhouse & swimming pool","Underground drainage and overhead water supply","Compound wall, entrance arch & security","Parks and avenue plantation throughout","Clear title with immediate spot registration","Bank loans available"],
+    connect: [["Regional Ring Road (RRR)","1 min"],["Shankarpally railway station","10 min"],["Mokila villa corridor","20 min"],["Kokapet · Financial District","35 min"]],
+    images: [["img/wc-layout.jpg","Official DTCP layout · Phase I & II"],["img/wc-location.jpg","Location plan (not to scale)"]]
+  },
+  {
+    id: "cyber-county", name: "Bhashyam Cyber County V", status: "running", badge: "Now Selling",
+    area: "Mangalpally, Near Adibatla & ORR Exit No. 12", address: "Sahebguda (V), Ibrahimpatnam (M), Ranga Reddy Dist.",
+    approval: "HMDA & RERA Approved", lp: "000412/LO/PLG/HMDA/2023", rate: 26000, sizes: "167 sq yd onwards",
+    extent: "65 Acres", plots: "Villa plots", loan: "Up to 50%", left: "Limited plots left",
+    banner: "img/cc-banner.jpg", tag: "Near TCS Adibatla", sizeChip: "167+ Sq. Yd", avail: "24 Left", loanShort: "Loans Avail.",
+    approvalSub: "000412/LO/PLG/HMDA/2023",
+    layouts: [["img/cc-layout.jpg","Official HMDA layout · 258 plots"]],
+    brochure: [["img/cc-brochure-1.jpg","Brochure page 1 of 7"],["img/cc-brochure-2.jpg","Brochure page 2 of 7"],["img/cc-brochure-3.jpg","Brochure page 3 of 7"],["img/cc-brochure-4.jpg","Brochure page 4 of 7"],["img/cc-brochure-5.jpg","Brochure page 5 of 7"],["img/cc-brochure-6.jpg","Brochure page 6 of 7"],["img/cc-brochure-7.jpg","Brochure page 7 of 7"]],
+    amen: ["Prime Location – Mangalpally, near Adibatla & ORR Exit No. 12 & 13","HMDA‑Approved Villa Plots – secure & legally compliant investment","Proximity to Major Hubs – TCS Adibatla, Foxconn, RGI Airport, TATA Aerospace, Pharma City & Fab City","High Appreciation Potential – surrounded by mega IT, Aerospace & Pharma developments"],
+    chips: ["Outer Ring Road (ORR Exit 12) (5 mins)","TCS Adibatla (79‑Acre IT Campus) (6 mins)","Foxconn Mega Manufacturing Facility (7 mins)"],
+    maps: "Sahebguda Mangalpally Adibatla Hyderabad",
+    pitch: "Your plot sits minutes from the ORR in the middle of Hyderabad's new jobs belt. TCS, Foxconn, TATA Aerospace and the new Ranga Reddy Collectorate are all your neighbours. A grand arch, clubhouse and pool make it a place to live, not just to invest.",
+    gallery: [["img/cc-banner.jpg","Entrance arch"],["img/gate.jpg","Grand entrance (render)"],["img/villa.jpg","Model villa"],["img/clubhouse.jpg","Clubhouse & pool"],["img/construction.jpg","Bhoomi puja & work"]],
+    highlights: ["HMDA‑approved, Vaastu‑planned villa plot layout","40 ft & 30 ft BT roads with tiled footpaths","Underground power, transformer & street lights","Underground drainage and an overhead water tank","Compound wall with a grand entrance arch","Clubhouse, swimming pool, cafeteria, kids' park & walking track","Lifetime maintenance of the venture","Villa construction available on request"],
+    connect: [["Outer Ring Road (Exit 12 / 13)","5 min"],["TCS Adibatla campus","6 min"],["Foxconn manufacturing hub","7 min"],["TATA Aerospace · Cognizant · IT SEZ","Nearby"],["R.R. District Collectorate","Nearby"],["RGIA Airport & GMR Township","15 min"],["L.B. Nagar Metro","20 km"],["Hi‑Tech City & Gachibowli","40 min"]],
+    images: [["img/location.jpg","Location plan (not to scale)"],["img/news.jpg","Growth around Adibatla & Future City in the news"]]
+  },
+  {
+    id: "kollur", name: "Bhashyam New Venture (Kollur, Nandigama)", status: "prelaunch", badge: "Pre‑Launch",
+    area: "Kollur – Nandigama (Near Kollur Exit 2, Tellapur, Neopolis, Gachibowli & Nanakramguda)", address: "Kollur – Nandigama, Sangareddy side, West Hyderabad",
+    approval: "HMDA Proposed", lp: "Final LP In Process", rate: null, sizes: "167 sq yd onwards",
+    extent: "20 Acres", plots: "150 plots", loan: "Available", left: "Pre‑launch bookings open",
+    banner: null, tag: "Near ORR Exit 2 • Tellapur", sizeChip: "167+ Sq. Yd", avail: "150 Plots", loanShort: "Available",
+    approvalSub: "Final LP In Process",
+    layouts: [], brochure: [],
+    amen: ["Bhashyam Developers' new venture coming soon at Kollur, Nandigama – bookings open now","Near Kollur Exit No. 2, Tellapur, Neopolis, Gachibowli & Nanakramguda","Luxury villas and apartments already under construction nearby","Families already living in the neighbouring villas"],
+    chips: ["Kollur ORR Exit Number 2 (2 mins)","Tellapur Hub (5 mins)","Neopolis Kokapet (10 mins)"],
+    maps: "Kollur Nandigama Hyderabad",
+    pitch: "Bhashyam's next launch, two minutes from the Kollur ORR exit and next door to Tellapur, Neopolis and Gachibowli's villa belt. Families are already living in the villas next to it. Early buyers get priority plot selection and pre‑launch pricing.",
+    gallery: [],
+    highlights: ["Upcoming HMDA layout, final LP in process","150 plots across 20 acres","Clear title with priority allotment for early bookings","Luxury villas and apartments already coming up next door","Bank loans available"],
+    connect: [["Kollur ORR Exit 2","2 min"],["Tellapur","5 min"],["Neopolis · Kokapet","10 min"],["Gachibowli · Nanakramguda","15 min"]],
+    images: []
+  }
+];
+
+const SOLD_OUT = [
+  ["Heritage County","Kothur · South Hyderabad","img/sold-heritage.jpg","Grand gate pillars, wide internal roads and stone‑marked plots, all handed over with clear titles."],
+  ["Landmark County","Kothur · South Hyderabad","img/sold-landmark.jpg","A signature Bhashyam arch opens onto blacktop roads, kerbing and working street lights."],
+  ["Oxygen County IV","Nandigama · North‑West","img/sold-oxygen.jpg","A tiled security gate, perimeter fencing, avenue trees and a full water network."],
+  ["Crystal County VII","Nandigama · North‑West","img/sold-crystal.jpg","Painted kerbs, mature greenery and a tall overhead water tank. Ready for homes."],
+  ["RRR County","Yellakonda · West Hyderabad","img/sold-rrr.jpg","A designer central park with curved stone paths, lawns and a garden pergola."]
+];
+
+/* ======================================================================= */
+
+const $ = s => document.querySelector(s);
+const fmtINR = n => "₹" + Math.round(n).toLocaleString("en-IN");
+const lakh = n => n >= 1e7 ? "₹" + (n/1e7).toFixed(2) + " Cr" : "₹" + (n/1e5).toFixed(1) + " L";
+const waLink = t => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
+const sign = `\n\n(From ${SITE})`;
+const V = id => VENTURES.find(v => v.id === id);
+
+/* ---------- venture cards ---------- */
+const msgVisit = v => `Hello Ravi garu 🙏\nI'd like to book a site visit for ${v.name} (${v.area}).\nPlease share available plots and a convenient time.${sign}`;
+const msgPrice = v => v.status === "prelaunch"
+  ? `Hello Ravi garu 🙏\nI'm interested in the new Bhashyam venture at ${v.name}.\nPlease share the pre‑launch price, layout and booking details.${sign}`
+  : `Hello Ravi garu 🙏\nPlease send the latest price sheet and available plot numbers for ${v.name} (${v.area}).${sign}`;
+const IC_EYE = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>`;
+const msgBrochure = v => `Hello Ravi garu 🙏\nPlease send the brochure and layout plan for ${v.name} (${v.area}).${sign}`;
+$("#vgrid").innerHTML = VENTURES.map(v => {
+  const pre = v.status === "prelaunch";
+  const prevBtn = (kind, label, cls) => v[kind].length
+    ? `<button class="pv ${cls}" data-lb="${v.id}:${kind}">${IC_EYE}${label}</button>`
+    : `<a class="pv ${cls}" target="_blank" rel="noopener" href="${waLink(msgBrochure(v))}">${IC_EYE}${label}</a>`;
+  return `
+  <article class="vc ${pre ? "pre" : ""}">
+    <div class="vc-ph" ${v.banner ? `style="background-image:url(${v.banner})"` : ""}>
+      ${pre ? `<div class="vc-soon"><div><b>COMING SOON</b><small>Kollur · Nandigama</small></div></div>` : ""}
+      <div class="vc-badges"><span class="bdg ${pre ? "up" : "run"}">${pre ? "Upcoming Pre‑Launch" : "Current Running"}</span><span class="bdg area">${v.tag}</span></div>
+      <div class="vc-price">${v.rate ? `<b>${fmtINR(v.rate)}<small>/ Sq. Yd</small></b>` : `<b class="gold">Bookings Open<small>(Pre‑Launch)</small></b>`}<span>${v.sizeChip}</span></div>
+    </div>
+    ${pre ? "" : `<div class="vc-prev"><span>PREVIEW:</span><div>${prevBtn("layouts","Layout Plan","l")}${prevBtn("brochure","Brochure","b")}</div></div>`}
+    <div class="vc-bd">
+      <div class="vc-t"><h3>${v.name}</h3>${pre ? `<span class="ob">BOOKINGS OPEN</span>` : ""}</div>
+      <p class="vc-loc">📍 ${v.area}</p>
+      <div class="vc-boxes">
+        <div class="ap"><span>${pre ? "Statutory Status" : "Statutory Approval"}</span><b>${v.approval}</b><small>${v.approvalSub}</small></div>
+        <div class="ti"><span>Title &amp; Reg.</span><b>100% Clear Title</b><small>${pre ? "Priority Allotment" : "Immediate Spot Reg."}</small></div>
+      </div>
+      <div class="vc-stats">
+        <div><span>Total Extent</span><b>${v.extent}</b></div>
+        <div><span>${pre ? "Total Layout" : "Available"}</span><b class="${pre ? "o" : "g"}">${v.avail}</b></div>
+        <div><span>Bank Loan</span><b>${v.loanShort}</b></div>
+      </div>
+      <div><p class="vc-h">🏅 ${pre ? "Highlights &amp; Living" : "Amenities &amp; Features"}</p><ul class="vc-am">${v.amen.map(a => `<li>${a}</li>`).join("")}</ul></div>
+      <div><p class="vc-h">🧭 Connectivity &amp; Proximity</p><div class="vc-cn">${v.chips.map(c => `<span>📍 ${c}</span>`).join("")}</div></div>
+      <div class="vc-acts">
+        <a class="btn btn-dk" target="_blank" rel="noopener" href="${waLink(msgVisit(v))}"><svg><use href="#i-call"/></svg>${pre ? "Book Site Visit / Pre‑Register" : "Book Free Site Visit"}</a>
+        <a class="btn btn-wa" target="_blank" rel="noopener" href="${waLink(msgPrice(v))}"><svg><use href="#i-wa"/></svg>${pre ? "WhatsApp Pre‑Launch Offer" : "WhatsApp Price Sheet"}</a>
+        <a href="#details" data-tab="${v.id}" style="text-align:center;font-size:13.5px;font-weight:700;color:var(--navy);padding-top:4px">View photos &amp; full details ›</a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <div class="container">
-        <p>&copy; 2024 AnkamRavi Realty. Authorized Channel Partner - Bhashyam Developers. All Rights Reserved.</p>
-        <p class="footer-disclaimer">This is a marketing website for channel partner advisory. All project approvals, RERA registrations, and statutory documents belong to Bhashyam Developers.</p>
-      </div>
-    </div>
-  </footer>
+  </article>`;}).join("");
 
-  <script src="script.js"></script>
+/* ---------- layout / brochure viewer ---------- */
+const lb = $("#lb"), strip = $("#lbStrip");
+let lbItems = [];
+function openLB(vid, kind){
+  const v = V(vid); lbItems = v[kind];
+  $("#lbTitle").textContent = v.name; $("#lbSub").textContent = kind === "layouts" ? "Layout plan" : "Brochure";
+  strip.innerHTML = lbItems.map(([src, cap]) => `<figure><img src="${src}" alt="${cap}"></figure>`).join("");
+  lb.classList.add("on"); document.body.style.overflow = "hidden"; strip.scrollLeft = 0; lbCount();
+  $("#lbPrev").style.visibility = $("#lbNext").style.visibility = lbItems.length > 1 ? "visible" : "hidden";
+  $("#lbClose").focus();
+}
+const lbIdx = () => Math.round(strip.scrollLeft / strip.clientWidth);
+function lbCount(){ const i = lbIdx(); $("#lbCount").textContent = (lbItems[i] || [,""])[1] + (lbItems.length > 1 ? ` · ${i+1}/${lbItems.length}` : ""); }
+function closeLB(){ lb.classList.remove("on"); document.body.style.overflow = ""; }
+strip.addEventListener("scroll", () => requestAnimationFrame(lbCount));
+strip.addEventListener("dblclick", e => { if (e.target.tagName === "IMG") e.target.classList.toggle("zoomed"); });
+$("#lbPrev").onclick = () => strip.scrollBy({left:-strip.clientWidth, behavior:"smooth"});
+$("#lbNext").onclick = () => strip.scrollBy({left:strip.clientWidth, behavior:"smooth"});
+$("#lbClose").onclick = closeLB;
+document.addEventListener("keydown", e => { if (!lb.classList.contains("on")) return; if (e.key === "Escape") closeLB(); if (e.key === "ArrowRight") $("#lbNext").click(); if (e.key === "ArrowLeft") $("#lbPrev").click(); });
+document.addEventListener("click", e => { const b = e.target.closest("[data-lb]"); if (b) { const [id, kind] = b.dataset.lb.split(":"); openLB(id, kind); } });
+$("#fvent").innerHTML = VENTURES.map(v => `<a href="#details" data-tab="${v.id}">${v.name}</a>`).join("") + `<a href="#soldout">Sold‑out ventures</a>`;
+
+/* ---------- venture detail tabs ---------- */
+$("#tabs").innerHTML = VENTURES.map((v,i) => `<button class="tab" role="tab" aria-selected="${i===0}" data-tab="${v.id}">${v.name}</button>`).join("");
+function showTab(id){
+  const v = V(id);
+  document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-selected", t.dataset.tab === id));
+  $("#detail").innerHTML = `
+    <div class="dhead">
+      <div>
+        <h3>${v.name}</h3>
+        <p class="addr">📍 ${v.address}</p>
+      </div>
+      <a class="btn btn-line" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v.maps)}"><svg><use href="#i-pin"/></svg>Open in Google Maps</a>
+    </div>
+    <p class="pitch" style="margin-top:14px">${v.pitch}</p>
+    ${v.gallery.length ? `<div class="gallery" style="--n:${v.gallery.length}">${v.gallery.map(([s,c]) => `<figure><img src="${s}" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join("")}</div>` : ""}
+    <div class="kv">
+      <div><span>Price</span><b>${v.rate ? fmtINR(v.rate) + " / sq yd" : "On request"}</b></div>
+      <div><span>Plot sizes</span><b>${v.sizes}</b></div>
+      <div><span>Approval</span><b>${v.approval}</b></div>
+      <div><span>Layout</span><b>${v.extent} · ${v.plots}</b></div>
+    </div>
+    <p style="font-size:12.5px;color:var(--muted);margin-top:8px">${v.lp}</p>
+    <div class="two">
+      <div class="panel"><h4>Why you'll love it</h4><ul class="ticks">${v.highlights.map(h => `<li>${h}</li>`).join("")}</ul></div>
+      <div class="panel"><h4>Getting there</h4><ul class="loc">${v.connect.map(([a,b]) => `<li>${a}<b>${b}</b></li>`).join("")}</ul></div>
+    </div>
+    ${v.images.length ? `<div class="two">${v.images.map(([s,c]) => `<figure class="official"><a href="${s}" target="_blank" rel="noopener"><img src="${s}" alt="${c}" loading="lazy"></a><p>${c} · tap to enlarge</p></figure>`).join("")}</div>` : ""}
+    <div class="dacts">
+      <a class="btn btn-wa" target="_blank" rel="noopener" href="${waLink(msgVisit(v))}"><svg><use href="#i-wa"/></svg>Book Site Visit</a>
+      <a class="btn btn-line" target="_blank" rel="noopener" href="${waLink(msgPrice(v))}">${v.status === "prelaunch" ? "Get pre‑launch offer" : "Get price sheet & plot list"}</a>
+    </div>`;
+}
+document.addEventListener("click", e => { const t = e.target.closest("[data-tab]"); if (t) showTab(t.dataset.tab); });
+showTab(VENTURES[0].id);
+
+/* ---------- sold out ---------- */
+$("#sgrid").innerHTML = SOLD_OUT.map(([n,a,img,d]) => `
+  <article class="scard"><div class="ph" style="background-image:url(${img})"><span class="stamp">SOLD OUT</span></div>
+  <div class="bd"><b>${n}</b><small>${a}</small><p>${d}</p></div></article>`).join("");
+
+/* ---------- booking form ---------- */
+const days = $("#days");
+(function(){
+  const d0 = new Date(), wd = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"], mo = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  for (let i = 0; i < 10; i++) {
+    const d = new Date(d0); d.setDate(d0.getDate() + i);
+    const b = document.createElement("button"); b.type = "button"; b.className = "day"; b.setAttribute("aria-pressed", i === 1);
+    b.dataset.v = `${wd[d.getDay()]}, ${d.getDate()} ${mo[d.getMonth()]} ${d.getFullYear()}`;
+    b.innerHTML = `<small>${i === 0 ? "Today" : i === 1 ? "Tomorrow" : wd[d.getDay()]}</small><b>${d.getDate()}</b><small>${mo[d.getMonth()]}</small>`;
+    days.appendChild(b);
+  }
+})();
+$("#venture").innerHTML = VENTURES.map(v => `<option value="${v.id}">${v.name} · ${v.rate ? fmtINR(v.rate) + "/sq yd" : "Pre‑launch"}</option>`).join("") + `<option value="any">Not sure yet: help me choose</option>`;
+function pick(group, sel){ group.addEventListener("click", e => { const b = e.target.closest(sel); if (!b) return; group.querySelectorAll(sel).forEach(x => x.setAttribute("aria-pressed", x === b)); updatePreview(); }); }
+pick(days, ".day"); pick($("#slots"), ".chip");
+$("#pickup").onchange = e => { $("#pickupFrom").style.display = e.target.checked ? "block" : "none"; updatePreview(); };
+["#name","#phone","#people","#pickupFrom","#venture"].forEach(s => $(s).addEventListener("input", updatePreview));
+$("#phone").addEventListener("input", e => { e.target.value = e.target.value.replace(/\D/g, "").slice(0, 10); });
+function visitMsg(){
+  const date = days.querySelector("[aria-pressed=true]").dataset.v, slot = $("#slots [aria-pressed=true]").dataset.v;
+  const vid = $("#venture").value, v = V(vid);
+  const name = $("#name").value.trim() || "—", phone = $("#phone").value.trim() || "—";
+  const pk = $("#pickup").checked ? `Yes, from ${$("#pickupFrom").value.trim() || "(area to confirm)"}` : "No, I'll come directly";
+  return `Hello Ravi garu 🙏\nI'd like to book a site visit.\n\n` +
+    `🏡 Venture: ${v ? `${v.name} (${v.area})` : "Not sure yet, please suggest"}\n` +
+    `📅 Date: ${date}\n⏰ Time: ${slot}\n👥 Visitors: ${$("#people").value}\n🚗 Pickup: ${pk}\n\nName: ${name}\nMobile: ${phone}${sign}`;
+}
+function updatePreview(){ const m = visitMsg(); $("#preview").textContent = m; $("#bookBtn").href = waLink(m); }
+function checkForm(e){
+  const okN = $("#name").value.trim().length >= 2, okP = /^[6-9]\d{9}$/.test($("#phone").value);
+  $("#f-name").classList.toggle("bad", !okN); $("#f-phone").classList.toggle("bad", !okP);
+  if (okN && okP) { updatePreview(); return; }
+  e.preventDefault(); (okN ? $("#phone") : $("#name")).focus();
+}
+$("#bookBtn").addEventListener("click", checkForm);
+$("#bookForm").addEventListener("submit", e => { e.preventDefault(); $("#bookBtn").click(); });
+
+/* ---------- generic WhatsApp buttons ---------- */
+const QUICK = {
+  visit: `Hello Ravi garu 🙏\nI'd like to book a free site visit for Bhashyam villa plots.\nPlease share available ventures, plots and a convenient time.${sign}`,
+  general: `Hello Ravi garu 🙏\nI'd like to know more about Bhashyam villa plots: Bhashyam Cyber County V, Bhashyam Western County and the new Kollur venture.${sign}`,
+  slots: `Hello Ravi garu 🙏\nI saw the sold‑out Bhashyam ventures. Which plots are still available in Bhashyam Cyber County V and Bhashyam Western County?${sign}`
+};
+document.querySelectorAll("[data-wa]").forEach(a => { a.href = waLink(QUICK[a.dataset.wa] || QUICK.general); a.target = "_blank"; a.rel = "noopener"; });
+
+updatePreview();
+</script>
 </body>
 </html>

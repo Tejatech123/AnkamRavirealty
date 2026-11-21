@@ -1,5 +1,5 @@
+# single-file build output (regenerate with: python3 build.py)
+ankam-ravi-realty-prototype.html
+__pycache__/
 .DS_Store
-Thumbs.db
-*.log
-.vscode/
-.idea/
+*.png
